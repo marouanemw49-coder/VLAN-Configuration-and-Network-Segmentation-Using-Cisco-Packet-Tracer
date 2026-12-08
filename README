@@ -1,25 +1,31 @@
 VLAN Configuration and Network Segmentation Using Cisco Packet Tracer
-Project Overview
+
+Project Overview :
 This project is a practical networking exercise created with Cisco Packet Tracer. It focuses on Virtual Local Area Networks (VLANs) and the organization of devices within a simulated network.
 
 The Packet Tracer project file is included in this repository:
 - Projet_pratique_Marouane_MOUAOUIYA_3AII_VLAN.pkt
-Objectives
+
+Objectives:
 - Explore VLAN concepts in a simulated network environment.
 - Practice configuring and organizing a network using VLANs.
 - Understand how logical network segmentation can support network administration.
-Tools
+
+Tools :
 - Cisco Packet Tracer — network simulation and configuration.
 Getting Started
 1. Install Cisco Packet Tracer.
 2. Clone or download this repository.
 3. Open Projet_pratique_Marouane_MOUAOUIYA_3AII_VLAN.pkt in Cisco Packet Tracer.
 4. Explore the network topology and inspect the device configurations.
-Project Structure
+
+Project Structure :
 .
 ├── Projet_pratique_Marouane_MOUAOUIYA_3AII_VLAN.pkt
 └── README.md
-Notes
+
+Notes :
 This README describes the project based on the available Packet Tracer file name and its VLAN topic. For a more detailed and fully accurate description, the project report or the network configuration details can be added, including the VLAN IDs, IP addressing plan, switch configuration, trunk links, inter-VLAN routing (if implemented), and test results.
-Author
+
+Author :
 Marouane MOUAOUIYA
